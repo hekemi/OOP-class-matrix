@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#222">
+<text x="450.0" y="28" text-anchor="middle" font-size="18">Время обратного обхода массива</text>
+<line x1="90" y1="435.0" x2="870" y2="435.0" stroke="#ddd"/>
+<text x="80" y="440.0" text-anchor="end" font-size="12">0</text>
+<line x1="90.0" y1="55" x2="90.0" y2="435" stroke="#eee"/>
+<text x="90.0" y="457" text-anchor="middle" font-size="12">0</text>
+<line x1="90" y1="340.0" x2="870" y2="340.0" stroke="#ddd"/>
+<text x="80" y="345.0" text-anchor="end" font-size="12">0.01339</text>
+<line x1="285.0" y1="55" x2="285.0" y2="435" stroke="#eee"/>
+<text x="285.0" y="457" text-anchor="middle" font-size="12">250,000</text>
+<line x1="90" y1="245.0" x2="870" y2="245.0" stroke="#ddd"/>
+<text x="80" y="250.0" text-anchor="end" font-size="12">0.02678</text>
+<line x1="480.0" y1="55" x2="480.0" y2="435" stroke="#eee"/>
+<text x="480.0" y="457" text-anchor="middle" font-size="12">500,000</text>
+<line x1="90" y1="150.0" x2="870" y2="150.0" stroke="#ddd"/>
+<text x="80" y="155.0" text-anchor="end" font-size="12">0.04017</text>
+<line x1="675.0" y1="55" x2="675.0" y2="435" stroke="#eee"/>
+<text x="675.0" y="457" text-anchor="middle" font-size="12">750,000</text>
+<line x1="90" y1="55.0" x2="870" y2="55.0" stroke="#ddd"/>
+<text x="80" y="60.0" text-anchor="end" font-size="12">0.05356</text>
+<line x1="870.0" y1="55" x2="870.0" y2="435" stroke="#eee"/>
+<text x="870.0" y="457" text-anchor="middle" font-size="12">1,000,000</text>
+<polyline points="90.1,435.0 90.1,435.0 90.1,435.0 90.1,435.0 90.1,435.0 90.2,434.9 90.2,434.9 90.2,434.9 90.3,434.9 90.3,434.9 90.3,434.9 90.4,434.8 90.5,434.6 90.5,434.8 90.6,434.7 90.7,434.6 90.8,434.6 90.9,434.6 91.1,434.4 91.3,434.4 91.5,434.4 91.7,434.3 91.9,434.1 92.3,433.8 92.6,433.7 93.0,433.5 93.5,433.4 94.0,433.2 94.7,432.9 95.4,432.5 96.3,432.0 97.3,431.5 98.4,431.3 99.7,430.9 101.2,429.1 103.0,429.5 105.1,428.1 107.4,427.1 110.2,424.8 113.4,423.5 117.0,421.5 121.3,419.1 126.2,418.0 131.9,415.4 138.5,411.5 146.1,408.8 155.0,401.0 165.2,398.5 177.0,393.5 190.7,386.8 206.6,378.7 225.0,370.2 246.2,358.4 270.8,346.2 299.3,338.2 332.2,314.8 370.3,290.1 414.4,282.3 465.5,255.6 524.6,220.2 593.1,188.6 672.3,154.0 763.9,112.8 870.0,55.0" fill="none" stroke="#1769aa" stroke-width="2"/>
+<circle cx="90.1" cy="435.0" r="3" fill="#d1495b"><title>k=100, среднее время=0.000004 с</title></circle>
+<circle cx="90.1" cy="435.0" r="3" fill="#d1495b"><title>k=116, среднее время=0.000004 с</title></circle>
+<circle cx="90.1" cy="435.0" r="3" fill="#d1495b"><title>k=134, среднее время=0.000005 с</title></circle>
+<circle cx="90.1" cy="435.0" r="3" fill="#d1495b"><title>k=155, среднее время=0.000006 с</title></circle>
+<circle cx="90.1" cy="435.0" r="3" fill="#d1495b"><title>k=179, среднее время=0.000007 с</title></circle>
+<circle cx="90.2" cy="434.9" r="3" fill="#d1495b"><title>k=208, среднее время=0.000008 с</title></circle>
+<circle cx="90.2" cy="434.9" r="3" fill="#d1495b"><title>k=240, среднее время=0.000009 с</title></circle>
+<circle cx="90.2" cy="434.9" r="3" fill="#d1495b"><title>k=278, среднее время=0.000011 с</title></circle>
+<circle cx="90.3" cy="434.9" r="3" fill="#d1495b"><title>k=322, среднее время=0.000013 с</title></circle>
+<circle cx="90.3" cy="434.9" r="3" fill="#d1495b"><title>k=373, среднее время=0.000015 с</title></circle>
+<circle cx="90.3" cy="434.9" r="3" fill="#d1495b"><title>k=431, среднее время=0.000017 с</title></circle>
+<circle cx="90.4" cy="434.8" r="3" fill="#d1495b"><title>k=499, среднее время=0.000021 с</title></circle>
+<circle cx="90.5" cy="434.6" r="3" fill="#d1495b"><title>k=578, среднее время=0.000057 с</title></circle>
+<circle cx="90.5" cy="434.8" r="3" fill="#d1495b"><title>k=669, среднее время=0.000030 с</title></circle>
+<circle cx="90.6" cy="434.7" r="3" fill="#d1495b"><title>k=774, среднее время=0.000043 с</title></circle>
+<circle cx="90.7" cy="434.6" r="3" fill="#d1495b"><title>k=896, среднее время=0.000061 с</title></circle>
+<circle cx="90.8" cy="434.6" r="3" fill="#d1495b"><title>k=1037, среднее время=0.000057 с</title></circle>
+<circle cx="90.9" cy="434.6" r="3" fill="#d1495b"><title>k=1201, среднее время=0.000062 с</title></circle>
+<circle cx="91.1" cy="434.4" r="3" fill="#d1495b"><title>k=1389, среднее время=0.000081 с</title></circle>
+<circle cx="91.3" cy="434.4" r="3" fill="#d1495b"><title>k=1608, среднее время=0.000080 с</title></circle>
+<circle cx="91.5" cy="434.4" r="3" fill="#d1495b"><title>k=1861, среднее время=0.000091 с</title></circle>
+<circle cx="91.7" cy="434.3" r="3" fill="#d1495b"><title>k=2154, среднее время=0.000104 с</title></circle>
+<circle cx="91.9" cy="434.1" r="3" fill="#d1495b"><title>k=2494, среднее время=0.000120 с</title></circle>
+<circle cx="92.3" cy="433.8" r="3" fill="#d1495b"><title>k=2886, среднее время=0.000163 с</title></circle>
+<circle cx="92.6" cy="433.7" r="3" fill="#d1495b"><title>k=3340, среднее время=0.000184 с</title></circle>
+<circle cx="93.0" cy="433.5" r="3" fill="#d1495b"><title>k=3866, среднее время=0.000206 с</title></circle>
+<circle cx="93.5" cy="433.4" r="3" fill="#d1495b"><title>k=4475, среднее время=0.000220 с</title></circle>
+<circle cx="94.0" cy="433.2" r="3" fill="#d1495b"><title>k=5179, среднее время=0.000259 с</title></circle>
+<circle cx="94.7" cy="432.9" r="3" fill="#d1495b"><title>k=5995, среднее время=0.000295 с</title></circle>
+<circle cx="95.4" cy="432.5" r="3" fill="#d1495b"><title>k=6939, среднее время=0.000356 с</title></circle>
+<circle cx="96.3" cy="432.0" r="3" fill="#d1495b"><title>k=8031, среднее время=0.000418 с</title></circle>
+<circle cx="97.3" cy="431.5" r="3" fill="#d1495b"><title>k=9295, среднее время=0.000493 с</title></circle>
+<circle cx="98.4" cy="431.3" r="3" fill="#d1495b"><title>k=10758, среднее время=0.000520 с</title></circle>
+<circle cx="99.7" cy="430.9" r="3" fill="#d1495b"><title>k=12452, среднее время=0.000578 с</title></circle>
+<circle cx="101.2" cy="429.1" r="3" fill="#d1495b"><title>k=14412, среднее время=0.000837 с</title></circle>
+<circle cx="103.0" cy="429.5" r="3" fill="#d1495b"><title>k=16681, среднее время=0.000777 с</title></circle>
+<circle cx="105.1" cy="428.1" r="3" fill="#d1495b"><title>k=19307, среднее время=0.000975 с</title></circle>
+<circle cx="107.4" cy="427.1" r="3" fill="#d1495b"><title>k=22346, среднее время=0.001113 с</title></circle>
+<circle cx="110.2" cy="424.8" r="3" fill="#d1495b"><title>k=25864, среднее время=0.001431 с</title></circle>
+<circle cx="113.4" cy="423.5" r="3" fill="#d1495b"><title>k=29936, среднее время=0.001626 с</title></circle>
+<circle cx="117.0" cy="421.5" r="3" fill="#d1495b"><title>k=34648, среднее время=0.001906 с</title></circle>
+<circle cx="121.3" cy="419.1" r="3" fill="#d1495b"><title>k=40103, среднее время=0.002243 с</title></circle>
+<circle cx="126.2" cy="418.0" r="3" fill="#d1495b"><title>k=46416, среднее время=0.002399 с</title></circle>
+<circle cx="131.9" cy="415.4" r="3" fill="#d1495b"><title>k=53723, среднее время=0.002761 с</title></circle>
+<circle cx="138.5" cy="411.5" r="3" fill="#d1495b"><title>k=62180, среднее время=0.003310 с</title></circle>
+<circle cx="146.1" cy="408.8" r="3" fill="#d1495b"><title>k=71969, среднее время=0.003698 с</title></circle>
+<circle cx="155.0" cy="401.0" r="3" fill="#d1495b"><title>k=83298, среднее время=0.004790 с</title></circle>
+<circle cx="165.2" cy="398.5" r="3" fill="#d1495b"><title>k=96411, среднее время=0.005151 с</title></circle>
+<circle cx="177.0" cy="393.5" r="3" fill="#d1495b"><title>k=111588, среднее время=0.005850 с</title></circle>
+<circle cx="190.7" cy="386.8" r="3" fill="#d1495b"><title>k=129155, среднее время=0.006787 с</title></circle>
+<circle cx="206.6" cy="378.7" r="3" fill="#d1495b"><title>k=149487, среднее время=0.007938 с</title></circle>
+<circle cx="225.0" cy="370.2" r="3" fill="#d1495b"><title>k=173020, среднее время=0.009137 с</title></circle>
+<circle cx="246.2" cy="358.4" r="3" fill="#d1495b"><title>k=200257, среднее время=0.010789 с</title></circle>
+<circle cx="270.8" cy="346.2" r="3" fill="#d1495b"><title>k=231782, среднее время=0.012517 с</title></circle>
+<circle cx="299.3" cy="338.2" r="3" fill="#d1495b"><title>k=268270, среднее время=0.013650 с</title></circle>
+<circle cx="332.2" cy="314.8" r="3" fill="#d1495b"><title>k=310501, среднее время=0.016938 с</title></circle>
+<circle cx="370.3" cy="290.1" r="3" fill="#d1495b"><title>k=359381, среднее время=0.020425 с</title></circle>
+<circle cx="414.4" cy="282.3" r="3" fill="#d1495b"><title>k=415956, среднее время=0.021526 с</title></circle>
+<circle cx="465.5" cy="255.6" r="3" fill="#d1495b"><title>k=481437, среднее время=0.025287 с</title></circle>
+<circle cx="524.6" cy="220.2" r="3" fill="#d1495b"><title>k=557226, среднее время=0.030270 с</title></circle>
+<circle cx="593.1" cy="188.6" r="3" fill="#d1495b"><title>k=644947, среднее время=0.034725 с</title></circle>
+<circle cx="672.3" cy="154.0" r="3" fill="#d1495b"><title>k=746476, среднее время=0.039602 с</title></circle>
+<circle cx="763.9" cy="112.8" r="3" fill="#d1495b"><title>k=863988, среднее время=0.045413 с</title></circle>
+<circle cx="870.0" cy="55.0" r="3" fill="#d1495b"><title>k=1000000, среднее время=0.053556 с</title></circle>
+<line x1="90" y1="55" x2="90" y2="435" stroke="#222"/>
+<line x1="90" y1="435" x2="870" y2="435" stroke="#222"/>
+<text x="480.0" y="498" text-anchor="middle" font-size="14">Количество обрабатываемых элементов (k)</text>
+<text x="22" y="245.0" text-anchor="middle" font-size="14" transform="rotate(-90 22 245.0)">Среднее время, секунды</text>
+</g>
+</svg>
